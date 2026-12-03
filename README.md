@@ -60,6 +60,13 @@ This folder contains the scripts and data related to the computational models us
 - **Surprise Model**:
   - This folder contains the code for the **Surprise Model**, a computational model that differs from the ToM models in that it relies on the principle of expectancy violations. The Surprise Model creates communicative signals by deviating from expected movement paths to capture the receiver's attention.
 
+### 3. **tcg_raw**
+This folder contains the trial-level data from all 40 participants (4,600 trials), converted from the original MATLAB recordings to CSV.
+
+- **`data/trials.csv`**: one row per trial, with the sender's message, the receiver's key presses and path, event timings, goals and outcome.
+- **`data/blocks.csv`**: one row per block, listing which model was used in each block for each participant.
+- See [`tcg_raw/README.md`](tcg_raw/README.md) for a full description of the task, the variables and how to load the data in Python, MATLAB or R.
+
 
 ---
 
